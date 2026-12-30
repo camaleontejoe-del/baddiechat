@@ -9,10 +9,10 @@ window.BADDIE_CONFIG = {
   // (vedi la guida GUIDA_WEB.md). Finché appId e vapidKey sono vuoti,
   // l'app funziona lo stesso ma avvisa solo quando è aperta.
   firebase: {
-    apiKey: "",            // dalla console Firebase: app Web -> firebaseConfig -> apiKey
+    apiKey: "AIzaSyDUQFNoqfE699m-xi1I87BowKUphzxrmnI",            // dalla console Firebase: app Web -> firebaseConfig -> apiKey
     projectId: "baddiechat-9c8f0",
     messagingSenderId: "136033986175",
-    appId: "",             // dalla console Firebase: app Web -> firebaseConfig -> appId (inizia con 1:136033986175:web:)
-    vapidKey: ""           // Impostazioni progetto -> Cloud Messaging -> Certificati push web -> chiave pubblica
+    appId: "1:136033986175:web:31dbee2ab5e076a597814a",             // dalla console Firebase: app Web -> firebaseConfig -> appId (inizia con 1:136033986175:web:)
+    vapidKey: "BA0A7YdStK0wM9cv3522eN3i1nQ0zVbs3LB9lMNRP0fcGy80TBYgia2YYZT5RbzpHkAzbnElOpOli6qIMl6eiK8"           // Impostazioni progetto -> Cloud Messaging -> Certificati push web -> chiave pubblica
   }
 };
